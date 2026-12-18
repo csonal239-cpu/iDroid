@@ -253,4 +253,4 @@ Other people's work in the repository and in the app stays under its own license
   ([its LICENSE](tools/fwprep/aea/LICENSE)).
 
 Contributions are under the license of the files they change, signed off under the
-Developer Certificate of Origin: [CONTRIBUTING.md](CONTRIBUTING.md).
+Developer Certificate of Origin: [CONTRIBUTING.md](CONTRIBUTING.md).ios
